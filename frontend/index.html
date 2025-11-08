@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RevoluTI.A</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+    <img src="assets/logo2.png" alt="Logo RevoluTI.A" class="logo">
+  </div>
+  </header>
+
+  <main>
+    <!-- Seção de Geração de Post -->
+    <section class="generator">
+      <h2>Gerar Post com IA</h2>
+
+      <div class="form-group">
+        <label for="platform">Plataforma:</label>
+        <select id="platform">
+          <option value="x">X (Twitter)</option>
+          <option value="instagram">Instagram</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="style">Estilo do post:</label>
+        <select id="style">
+          <option value="informativo">Informativo</option>
+          <option value="motivacional">Motivacional</option>
+          <option value="tecnico">Técnico</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="topic">Tema:</label>
+        <input type="text" id="topic" placeholder="Ex: O impacto da IA na tecnologia" />
+      </div>
+
+      <button id="generate-btn">🚀 Gerar Post com IA</button>
+
+      <div id="generated-post" class="generated-post hidden">
+        <h3>Post Gerado</h3>
+        <p id="post-content"></p>
+        <small id="post-subtitle"></small>
+
+        <div class="editor">
+          <textarea id="post-edit" placeholder="Edite o texto aqui..."></textarea>
+          <button id="save-btn">💾 Salvar no Banco</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Gerenciamento -->
+    <section class="manager">
+      <h2>Minhas Postagens</h2>
+
+      <div class="filter">
+        <label for="filter-platform">Filtrar por:</label>
+        <select id="filter-platform">
+          <option value="x">X (Twitter)</option>
+          <option value="instagram">Instagram</option>
+        </select>
+      </div>
+
+      <div id="posts-list" class="posts-list">
+        <p>Nenhuma postagem salva ainda.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 RevoluTI.A | Desenvolvido na Oficina de IA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
